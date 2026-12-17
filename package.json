@@ -1,7 +1,28 @@
 {
   "name": "gofarm-starter-kits",
   "private": true,
-  "description": "GoFarm starter kit — the monorepo layout, configs and a small contract-validated sample data layer",
+  "description": "Lean starter for GoFarm, the full-stack organic grocery marketplace: Turborepo with Next.js storefront, admin and Seller Centre, Express API and Expo app on a small Zod-validated sample data layer",
+  "homepage": "https://preview.gofarm.reactbd.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noorjsdivs/gofarm-starter-kits.git"
+  },
+  "author": "ReactBD (https://reactbd.com)",
+  "keywords": [
+    "gofarm",
+    "ecommerce",
+    "marketplace",
+    "grocery",
+    "multi-vendor",
+    "nextjs",
+    "express",
+    "expo",
+    "react-native",
+    "turborepo",
+    "zod",
+    "typescript",
+    "starter-kit"
+  ],
   "packageManager": "pnpm@10.24.0",
   "engines": {
     "node": ">=22.18.0",

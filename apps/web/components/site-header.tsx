@@ -14,12 +14,12 @@ export function SiteHeader() {
             Products
           </Link>
           <a
-            href={links.storefrontDemo}
+            href={links.preview}
             target="_blank"
             rel="noopener noreferrer"
             className="hidden hover:text-gofarm-green sm:inline"
           >
-            Full demo
+            Preview & docs
           </a>
           <a
             href={links.buy}

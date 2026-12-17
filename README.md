@@ -1,30 +1,54 @@
 <div align="center">
 
+<a href="https://preview.gofarm.reactbd.com">
+  <img src=".github/assets/cover.jpg" alt="GoFarm: organic grocery marketplace with a storefront, admin dashboard, Seller Centre, REST API and iOS/Android app" width="100%" />
+</a>
+
 # GoFarm starter kit
 
-**The GoFarm monorepo layout, configs and a small sample data layer: three products, each with its full data structure.**
+**A lean, ready-to-run starter for GoFarm, the full-stack organic grocery marketplace.**
+The real monorepo layout and tooling, with a small sample data layer: three products, each with its full data structure.
 
+[**Preview & docs**](https://preview.gofarm.reactbd.com) ·
 [**Buy the full source code**](https://buymeacoffee.com/reactbd/e/484104) ·
-[Live demo](https://gofarm.reactbd.com) ·
-[Documentation](https://preview.gofarm.reactbd.com/docs/introduction)
+[Live demo](https://gofarm.reactbd.com)
+
+![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)
+![React 19](https://img.shields.io/badge/React-19-149eca?logo=react)
+![Express 5](https://img.shields.io/badge/Express-5-000000?logo=express)
+![Expo SDK 58](https://img.shields.io/badge/Expo-SDK_58-000020?logo=expo)
+![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?logo=typescript&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-4-3e67b1?logo=zod)
+![Turborepo](https://img.shields.io/badge/Turborepo-pnpm-ef4444?logo=turborepo)
 
 </div>
 
 ---
 
-This starter mirrors the structure and tooling of [GoFarm](https://preview.gofarm.reactbd.com), a full-stack organic grocery marketplace. It runs out of the box with no database or API keys: every app reads the same small sample data layer, and that data is checked against GoFarm's real Zod contracts on every build.
+## About
+
+GoFarm is an organic grocery marketplace: a customer storefront, an admin dashboard, a Seller Centre for marketplace shops, a REST API and an iOS/Android app, all in one TypeScript monorepo with shared Zod contracts.
+
+This starter kit gives you that monorepo's structure and setup with the heavy parts left out. It runs out of the box with no database or API keys: every app reads the same small sample data layer, and that data is checked against GoFarm's real contracts on every build. Use it to explore the architecture and data shapes, or as the base for your own store.
 
 It is a starting point, not the product. Sign-in, cart, checkout, payments and the complete admin and Seller Centre screens are in the full version.
 
+- **Preview and documentation:** <https://preview.gofarm.reactbd.com>
+- **Author:** [ReactBD](https://reactbd.com)
+- **Topics:** e-commerce · marketplace · grocery · multi-vendor · Next.js · Express · Expo · React Native · Turborepo · Zod · TypeScript
+
 ## Get the full version
+
+<img src=".github/assets/whats-inside.jpg" alt="What's inside the full GoFarm source: storefront, admin dashboard, Seller Centre, REST API, mobile app, static demos and docs" width="100%" />
 
 | | |
 | --- | --- |
 | 🛒 **Buy the full source code** | <https://buymeacoffee.com/reactbd/e/484104> |
+| 🌐 **Preview and docs** | <https://preview.gofarm.reactbd.com> |
 | Storefront demo | <https://gofarm.reactbd.com> |
 | Admin demo | <https://admin.gofarm.reactbd.com> |
 | Seller Centre demo | <https://seller.gofarm.reactbd.com> |
-| Docs | <https://preview.gofarm.reactbd.com/docs/introduction> |
+| Documentation | <https://preview.gofarm.reactbd.com/docs/introduction> |
 | License terms | <https://reactbd.com/license> |
 | Support | <https://buymeacoffee.com/reactbd> |
 
@@ -184,6 +208,6 @@ Every image in the sample is a CC0 (public domain) photo from [rawpixel](https:/
 
 <div align="center">
 
-Made by [ReactBD](https://reactbd.com) · [**Get the full GoFarm source code →**](https://buymeacoffee.com/reactbd/e/484104)
+Made by [ReactBD](https://reactbd.com) · [Preview & docs](https://preview.gofarm.reactbd.com) · [**Get the full GoFarm source code →**](https://buymeacoffee.com/reactbd/e/484104)
 
 </div>
