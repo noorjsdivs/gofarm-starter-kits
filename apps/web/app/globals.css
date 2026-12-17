@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* GoFarm tokens (greens, orange, radii) shared with the admin and the Seller Centre. */
+@import "@gofarm/ui/theme.css";
+
+/* Tailwind skips node_modules: scan the shared UI kit's source for class names. */
+@source "../../../packages/ui/src";

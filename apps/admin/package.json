@@ -1,0 +1,32 @@
+{
+  "name": "@gofarm/admin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GoFarm starter admin dashboard — Next.js 16 on the sample data",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "typecheck": "next typegen && tsc --noEmit",
+    "clean": "rm -rf .next .turbo"
+  },
+  "dependencies": {
+    "@gofarm/contracts": "workspace:*",
+    "@gofarm/sample-data": "workspace:*",
+    "@gofarm/ui": "workspace:*",
+    "lucide-react": "^1.89.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@gofarm/typescript-config": "workspace:*",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.2"
+  }
+}

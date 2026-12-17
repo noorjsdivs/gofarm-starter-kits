@@ -1,0 +1,11 @@
+{
+  "extends": "@gofarm/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "noUncheckedIndexedAccess": false,
+    "incremental": false,
+    "plugins": [],
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "exclude": ["node_modules"]
+}

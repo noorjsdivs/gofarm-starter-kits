@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* GoFarm dashboard theme (tokens, light-only base layer) — shared with the other apps. */
+@import "@gofarm/ui/theme.css";
+
+/* Tailwind skips node_modules: scan the shared UI kit's source for class names. */
+@source "../../../../packages/ui/src";

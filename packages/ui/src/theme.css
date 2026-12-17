@@ -1,0 +1,151 @@
+/*
+ * GoFarm dashboard theme — shared by apps/admin and apps/seller.
+ *
+ * Each app's globals.css does:
+ *   @import "tailwindcss";
+ *   @import "@gofarm/ui/theme.css";
+ *   @source "<path to>/packages/ui/src";
+ */
+@import "tw-animate-css";
+
+/*
+ * GoFarm theme. Structure follows the Grovia admin (deep brand sidebar, accent
+ * group labels, pastel KPI tiles, card/tile/control radii); colours are GoFarm's
+ * (logo greens #05A845 / #015132, accent orange #fe8f18).
+ */
+@theme {
+  --font-sans: var(--font-jost), ui-sans-serif, system-ui, sans-serif;
+
+  /* Storefront palette (apps/web/app/globals.css) */
+  --color-gofarm-green: #00a844;
+  --color-gofarm-light-green: #3b9c3c;
+  --color-gofarm-orange: #fe8f18;
+  --color-gofarm-light-orange: #fff7ee;
+  --color-gofarm-gray: #6b7280;
+  --color-gofarm-light-gray: #e5e7eb;
+
+  /* Brand roles */
+  --color-brand: #015132;
+  --color-brand-deep: #013a24;
+  --color-accent: #fe8f18;
+  --color-primary: #00a844;
+  --color-primary-hover: #008f3a;
+  --color-primary-soft: #e6f6ec;
+  --color-primary-foreground: #ffffff;
+
+  /* Surfaces & text */
+  --color-background: #f5f8f4;
+  --color-foreground: #14261d;
+  --color-card: #ffffff;
+  --color-muted: #f1f5f0;
+  --color-muted-foreground: #5b6d63;
+  --color-border: #dfe7dc;
+  --color-ring: #00a844;
+
+  /* Status (always paired with an icon or label) */
+  --color-success: #12924a;
+  --color-warning: #d97706;
+  --color-destructive: #dc2626;
+  --color-info: #2563eb;
+
+  /* KPI tile tones */
+  --color-kpi-mint: color-mix(in srgb, var(--color-primary) 18%, white);
+  --color-kpi-sun: color-mix(in srgb, #ffb400 30%, white);
+  --color-kpi-peach: color-mix(in srgb, var(--color-accent) 24%, white);
+  --color-kpi-blush: color-mix(in srgb, var(--color-destructive) 13%, white);
+  --color-kpi-lilac: color-mix(in srgb, #7c5cff 18%, white);
+  --color-kpi-sky: color-mix(in srgb, var(--color-info) 16%, white);
+
+  --radius-card: 20px;
+  --radius-tile: 14px;
+  --radius-control: 10px;
+  --radius-lg: 0.75rem;
+  --radius-md: 0.625rem;
+  --radius-sm: 0.375rem;
+
+  --shadow-pop: 0 24px 48px -22px rgb(1 58 36 / 0.35);
+  --shadow-card: 0 1px 2px rgb(1 58 36 / 0.04), 0 8px 24px -16px rgb(1 58 36 / 0.18);
+}
+
+@layer base {
+  /* The dashboards are light-only: OS dark mode and Chrome's auto-dark must never
+     recolour pages, form controls or scrollbars. */
+  :root {
+    color-scheme: only light;
+  }
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /*
+   * Grid items default to `min-width: auto`, so one long truncated line (an order id, a
+   * product name) can widen an implicit grid column past a phone screen. Let them shrink;
+   * zero specificity, so any `min-w-*` utility still wins.
+   */
+  :where(.grid) > * {
+    min-width: 0;
+  }
+
+  /*
+   * Tailwind v4's preflight no longer gives buttons a pointer. Everything clickable gets
+   * one back here (utilities such as `cursor-*` still win), and anything disabled reads
+   * as not-allowed.
+   */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="switch"]:not(:disabled),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="menuitem"]:not([data-disabled]),
+  [role="menuitemcheckbox"]:not([data-disabled]),
+  [role="menuitemradio"]:not([data-disabled]),
+  [role="option"]:not([aria-disabled="true"]),
+  [role="checkbox"]:not(:disabled),
+  summary,
+  label[for],
+  select:not(:disabled),
+  input:is([type="checkbox"], [type="radio"], [type="color"], [type="file"]):not(:disabled),
+  ::file-selector-button {
+    cursor: pointer;
+  }
+  :disabled,
+  [aria-disabled="true"],
+  [role="menuitem"][data-disabled] {
+    cursor: not-allowed;
+  }
+}
+
+@utility scroll-slim {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 0.18) transparent;
+}
+
+@utility shimmer {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-muted);
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.65), transparent);
+    animation: shimmer 1.4s infinite;
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer::after {
+    animation: none;
+  }
+}

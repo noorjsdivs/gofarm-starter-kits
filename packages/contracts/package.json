@@ -1,0 +1,32 @@
+{
+  "name": "@gofarm/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared Zod schemas and types for the GoFarm API contract",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch --preserveWatchOutput",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist .turbo"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@gofarm/typescript-config": "workspace:*",
+    "typescript": "^6.0.2"
+  }
+}
